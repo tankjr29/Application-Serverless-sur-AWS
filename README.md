@@ -1,150 +1,164 @@
+<div align="center">
 
-# 🌍 Site Web - Université Félix Houphouët-Boigny (UFHB)
+# 🌍 Site Web — Université Félix Houphouët-Boigny (UFHB)
 
-Ce projet est une maquette interactive de présentation de l'Université Félix Houphouët-Boigny, réalisée dans le cadre d’un TP de cloud computing. Il met en avant les UFR, l’histoire, la vie étudiante et les défis de l’université à travers une interface moderne et responsive.
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](#) [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)](#) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](#) [![AWS](https://img.shields.io/badge/AWS-S3%20%7C%20Lambda%20%7C%20API%20Gateway-232F3E?style=flat&logo=amazon-aws&logoColor=white)](#) [![GitHub Pages](https://img.shields.io/badge/D%C3%A9ploiement-GitHub%20Pages-222222?style=flat&logo=github)](#)
 
-## 🏛️ Objectifs du projet
+**[🇫🇷 Français](#-fran%C3%A7ais) • [🇬🇧 English](#-english)**
 
-- Créer une page d’accueil immersive avec image de fond et slogan
-- Présenter les UFR sous forme de cartes interactives
-- Intégrer une section historique et des statistiques clés
-- Proposer un formulaire de contact avec envoi vers une API
-- Afficher dynamiquement les soumissions reçues
-- Gérer les erreurs via une page `404`
+</div>
 
-## 📁 Structure du projet
+---
 
+## 🇫🇷 Français
+
+Maquette interactive de présentation de l’**Université Félix Houphouët-Boigny (UFHB)**, réalisée dans le cadre d’un **TP de Cloud Computing**. Le site met en avant les UFR, l’histoire, la vie étudiante et les défis de l’université à travers une interface moderne, responsive et adossée à une architecture **AWS serverless**.
+
+### 🏛️ Objectifs du projet
+
+* Créer une page d’accueil immersive avec image de fond et slogan
+* Présenter les UFR sous forme de cartes interactives avec modales
+* Intégrer une section historique et des statistiques clés
+* Proposer un formulaire de contact avec envoi vers une API (upload d’image inclus)
+* Afficher dynamiquement les soumissions reçues
+* Gérer les erreurs de navigation via une page `404` personnalisée
+
+### 🏗️ Architecture Cloud
+
+```text
+Utilisateur (Navigateur)
+   │
+   ├──► Amazon S3 (Hébergement statique : index.html, error.html, assets)
+   │
+   └──► Amazon API Gateway ──► AWS Lambda (Traitement des soumissions du formulaire)
 ```
-Mon site/
-│
+
+### 📁 Structure du projet
+
+```text
+Site-Ufhb/
 ├── index.html          # Page principale du site
 ├── error.html          # Page d’erreur 404 personnalisée
 ├── image.png           # Image de fond du campus
 └── README.md           # Documentation du projet
 ```
 
-## 🚀 Technologies utilisées
+### 🚀 Technologies utilisées
 
-- **HTML5 / CSS3** : structure et design responsive
-- **JavaScript** : interactions dynamiques et gestion du formulaire
-- **AWS Lambda & API Gateway** : backend sans serveur pour les soumissions
-- **S3 Bucket** : hébergement statique du site
-- **GitHub Pages** *(optionnel)* : déploiement public
+| Couche | Technologies |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3 (responsive), JavaScript (DOM, fetch API) |
+| **Backend Serverless** | AWS Lambda, Amazon API Gateway |
+| **Hébergement** | Amazon S3 (Static Website Hosting) / GitHub Pages *(optionnel)* |
 
-## 📌 Fonctionnalités clés
+### 📌 Fonctionnalités clés
 
-- Navigation fluide avec ancrage et scroll animé
-- Cartes UFR interactives avec modales détaillées
-- Formulaire de contact avec upload d’image
-- Affichage des soumissions en temps réel
-- Design adaptatif pour mobile et desktop
+* Navigation fluide avec ancrages et défilement animé
+* Cartes UFR interactives avec fenêtres modales détaillées
+* Formulaire de contact avec prise en charge de l’upload d’image
+* Affichage dynamique des soumissions reçues
+* Design adaptatif (mobile, tablette et desktop)
 
-## 🧪 Tester le site localement
+### 🧪 Tester en local
 
 1. Cloner le dépôt :
+
    ```bash
    git clone git@github.com:JunRoot29/Site-Ufhb.git
+   cd Site-Ufhb
    ```
-2. Ouvrir `index.html` dans un navigateur
-3. Tester les interactions et le formulaire
+2. Ouvrir `index.html` dans un navigateur web.
+3. Tester la navigation, les modales UFR et le formulaire de contact.
 
-## 🛠️ Déploiement sur GitHub Pages (optionnel)
+### 🛠️ Déploiement sur GitHub Pages *(optionnel)*
 
-1. Aller dans les **Settings** du dépôt
-2. Activer **GitHub Pages** sur la branche `main` ou `master`
-3. Le site sera accessible à l’URL :  
+1. Aller dans **Settings → Pages** du dépôt GitHub.
+2. Sélectionner la branche `main` (ou `master`) puis enregistrer.
+3. Le site sera accessible à l’adresse :\
    `https://junroot29.github.io/Site-Ufhb/`
 
-## ⚠️ Remarques
+### ⚠️ Avertissement
 
-> Ce site est une **maquette fictive** réalisée dans le cadre d’un TP. Il ne représente pas le site officiel de l’UFHB.
+> Ce site est une **maquette fictive** réalisée à des fins pédagogiques dans le cadre d’un TP de cloud computing. Il ne représente pas le site officiel de l’UFHB.
 
 ---
 
-## 📬 Contact
+## 🇬🇧 English
 
-Pour toute question ou suggestion :
-**Junior Agbenonzan**  
-📧 junioragbenonzan31@gmail.com
+Interactive mockup showcasing **Félix Houphouët-Boigny University (UFHB)**, created as part of a **Cloud Computing assignment**. It highlights the university’s faculties (UFR), history, student life, and current challenges through a modern, responsive interface powered by a **serverless AWS** backend.
 
+### 🏛️ Project Goals
 
-<div align="center">
-Fait avec ❤️ et ☕ à Abidjan | © 2025 Junior Kossivi
-</div>
-======================================================================================================================================================
+* Create an immersive homepage with background imagery and slogan
+* Showcase UFRs using interactive cards with modal details
+* Include a historical section and key statistics
+* Provide a contact form connected to an API (with image upload support)
+* Dynamically display received submissions
+* Handle broken routes with a custom `404` error page
 
-======================================================================================================================================================
+### 🏗️ Cloud Architecture
 
-# 🌍 Website Project – Félix Houphouët-Boigny University (UFHB)
-
-This project is an interactive mockup showcasing Félix Houphouët-Boigny University, created as part of a cloud computing assignment. It highlights the university’s faculties (UFR), history, student life, and current challenges through a modern and responsive interface.
-
-## 🏛️ Project Goals
-
-- Create an immersive homepage with background imagery and slogan
-- Showcase UFRs using interactive cards
-- Include a historical section and key statistics
-- Provide a contact form with API submission
-- Dynamically display received submissions
-- Handle errors with a custom `404` page
-
-## 📁 Project Structure
-
+```text
+User (Browser)
+   │
+   ├──► Amazon S3 (Static Hosting: index.html, error.html, assets)
+   │
+   └──► Amazon API Gateway ──► AWS Lambda (Form submission handler)
 ```
-Mon site/
-│
+
+### 📁 Project Structure
+
+```text
+Site-Ufhb/
 ├── index.html          # Main website page
 ├── error.html          # Custom 404 error page
 ├── image.png           # Campus background image
 └── README.md           # Project documentation
 ```
 
-## 🚀 Technologies Used
+### 🚀 Technologies Used
 
-- **HTML5 / CSS3**: structure and responsive design
-- **JavaScript**: dynamic interactions and form handling
-- **AWS Lambda & API Gateway**: serverless backend for submissions
-- **S3 Bucket**: static site hosting
-- **GitHub Pages** *(optional)*: public deployment
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3 (responsive), JavaScript (DOM, fetch API) |
+| **Serverless Backend** | AWS Lambda, Amazon API Gateway |
+| **Hosting** | Amazon S3 (Static Website Hosting) / GitHub Pages *(optional)* |
 
-## 📌 Key Features
+### 📌 Key Features
 
-- Smooth navigation with anchor links and animated scrolling
-- Interactive UFR cards with modal details
-- Contact form with image upload support
-- Real-time display of submissions
-- Mobile and desktop responsive design
+* Smooth navigation with anchor links and animated scrolling
+* Interactive UFR cards with detailed modal views
+* Contact form with image upload support
+* Real-time / dynamic display of received submissions
+* Responsive design for mobile, tablet, and desktop
 
-## 🧪 Test Locally
+### 🧪 Run Locally
 
 1. Clone the repository:
+
    ```bash
    git clone git@github.com:JunRoot29/Site-Ufhb.git
+   cd Site-Ufhb
    ```
-2. Open `index.html` in your browser
-3. Explore interactions and test the form
+2. Open `index.html` in your web browser.
+3. Explore the interactions, modals, and contact form.
 
-## 🛠️ Deploying with GitHub Pages (optional)
+### 🛠️ Deploy with GitHub Pages *(optional)*
 
-1. Go to the repository **Settings**
-2. Enable **GitHub Pages** on the `main` or `master` branch
-3. Your site will be available at:  
+1. Go to the repository **Settings → Pages**.
+2. Enable **GitHub Pages** on the `main` (or `master`) branch.
+3. The site will be live at:\
    `https://junroot29.github.io/Site-Ufhb/`
 
-## ⚠️ Disclaimer
+### ⚠️ Disclaimer
 
-> This site is a **fictional mockup** created for educational purposes. It does not represent the official website of UFHB.
+> This website is a **fictional mockup** created for educational purposes as part of a cloud computing lab. It does not represent the official UFHB website.
 
 ---
 
 ## 📬 Contact
 
-For questions or suggestions:  
-**Junior Agbenonzan**  
-📧 junioragbenonzan31@gmail.com
-```
+**Junior Agbenonzan**\
+📧 [junioragbenonzan31@gmail.com](mailto:junioragbenonzan31@gmail.com)
 
-<div align="center">
-Made with ❤️ and ☕ in Abidjan | © 2025 Junior Kossivi
-</div>
-
+<div align="center"> Fait avec ❤️ et ☕ à Abidjan | © 2025 Junior Kossivi </div>
